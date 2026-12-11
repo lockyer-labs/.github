@@ -11,4 +11,4 @@ Open-source projects by [Daniel Lockyer](https://daniellockyer.com).
 
 ## Sponsoring
 
-These projects are free and open source. If they save you time or CI minutes, consider [sponsoring Daniel Lockyer on GitHub](https://github.com/sponsors/daniellockyer) to support their upkeep.
+These projects are free and open source. If they save you time, CI minutes or money, consider [sponsoring Daniel Lockyer on GitHub](https://github.com/sponsors/daniellockyer) to support their upkeep.
